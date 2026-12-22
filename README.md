@@ -12,6 +12,17 @@ This repository provides a reproducible benchmark suite for **segment-wise LUT (
 </p>
 <p align="center"><em>Physical hardware platforms validated in this work: Arduino Mega 2560 R3 (ATmega2560, 8-bit AVR) and ESP32-C3 SuperMini (RISC-V), shown with 1-euro coin for scale.</em></p>
 
+## Publications
+
+- **Segment-wise quantization.** O. Kuznetsov. [LUT-KAN: segment-wise LUT quantization for fast KAN inference](https://doi.org/10.1007/s00521-026-12683-y). *Neural Computing and Applications* (2026).
+- **CPU toolkit.** O. Kuznetsov. [LUT-KAN: An open software toolkit for LUT-compiled and quantized CPU inference of Kolmogorov–Arnold networks](https://doi.org/10.1016/j.neucom.2026.133774). *Neurocomputing* (2026). The [software archive](https://doi.org/10.5281/zenodo.18177146) identifies the release cited by the toolkit paper.
+
+### Related research on microcontrollers
+
+- O. Kuznetsov. [Look-Up Table Optimization for Kolmogorov-Arnold Networks on Microcontrollers](https://doi.org/10.1109/LES.2026.3704316). *IEEE Embedded Systems Letters* (2026).
+- O. Kuznetsov. [LUT-KAN: Look-up table acceleration of Kolmogorov–Arnold networks on resource-constrained microcontrollers for embedded edge inference](https://doi.org/10.1016/j.sysarc.2026.103923). *Journal of Systems Architecture* (2026).
+- O. Kuznetsov. [LUT-Compiled Kolmogorov-Arnold Networks for Lightweight DoS Detection on IoT Edge Devices](https://doi.org/10.1109/JIOT.2026.3744837). *IEEE Internet of Things Journal* (2026). See the [DoS deployment code](https://github.com/KuznetsovKarazin/kan-dos-detection/tree/lut-v2).
+
 ## What's New in v2.2.0
 
 - ✅ **Endpoint-consistent LUT contract**: each spline segment now stores both endpoints, with
@@ -257,17 +268,34 @@ The leakage-free CICIDS2017 training pipeline and trained-model provenance are f
 
 ## Citation
 
-For software reproducibility, use the `v2.2.0` release together with the frozen `reproducibility/ncaa_r1/` record.
+For the segment-wise study, use [v2.2.0](https://github.com/KuznetsovKarazin/lut-kan/tree/v2.2.0) together with the frozen `reproducibility/ncaa_r1/` record.
 
-If you use this work in your research, please cite:
+<details>
+<summary>Cite the CPU toolkit article (BibTeX)</summary>
+
+```bibtex
+@article{kuznetsov2026toolkit,
+  author  = {Kuznetsov, Oleksandr},
+  title   = {{LUT-KAN: An open software toolkit for LUT-compiled and quantized CPU inference of
+             Kolmogorov--Arnold networks}},
+  journal = {Neurocomputing},
+  year    = {2026},
+  pages   = {133774},
+  doi     = {10.1016/j.neucom.2026.133774}
+}
+```
+
+</details>
+
+For the segment-wise quantization method, cite the following article.
 
 ```bibtex
 @article{Kuznetsov_2026,
   title   = {LUT-KAN: Segment-wise LUT Quantization for Fast KAN Inference},
   author  = {Kuznetsov, Oleksandr},
-  journal = {arXiv preprint arXiv:2601.03332},
+  journal = {Neural Computing and Applications},
   year    = {2026},
-  url     = {https://arxiv.org/abs/2601.03332}
+  doi     = {10.1007/s00521-026-12683-y}
 }
 ```
 
